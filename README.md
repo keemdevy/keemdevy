@@ -1,54 +1,56 @@
-## Hi there 👋
+## Sungwoo Kim (김성우) · `anarchos`
 
-### Hi there 👋
+**Full-stack developer — backend, frontend, and infrastructure handled by one person.**
 
-I'm **Philip** — a developer who learns by writing things down.
+I work on systems that are already running: legacy modernization, performance
+bottlenecks, and putting AI features into production without breaking what's there.
 
-This profile is where I share what I build, break, and figure out along the way.
-
----
-
-#### 🔭 What I'm working on
-
-- Building a personal knowledge system across **Notion** + **GitHub**
-- Writing small TILs to make learning compound
-- Exploring: 
-
-#### 🌱 Currently learning
-
-- 
-
-#### 📝 Where I write
-
-- [TIL](https://github.com/keemdevy/til) — bite-sized daily learnings
-- 
-
-#### 📫 Reach me
-
-- Email: keemdevy@gmail.com
+The thing I care about most is not speed. It's that **a system should never fail
+silently.** Before adding features I ask three questions — does an alert fire when
+something breaks, is the failed item recorded somewhere, and can it be rolled back.
 
 ---
 
-<sub>_Last updated: 2026-04_</sub>
+### What I do
+
+| | |
+|---|---|
+| **Backend** | Java 8/11/17 · Spring Boot · Spring Batch · Spring Security · MyBatis · JPA · RESTful API |
+| **Frontend** | TypeScript · React · Next.js · Vue.js · Tailwind CSS |
+| **Data** | MariaDB · MySQL · PostgreSQL · MongoDB · Redis |
+| **Infra** | AWS (EC2/RDS/S3) · Docker · Jenkins · Nginx · GitHub Actions |
+| **AI** | OpenAI API · Claude API · RAG pipelines · agent workflows |
+
+Commercial experience is in public-sector platforms, commerce backends, and
+high-volume messaging. I've integrated ERPs, three payment providers, and moved a
+service from physical servers to the cloud without downtime.
+
+**What I don't claim:** large-scale Kubernetes operations, Terraform,
+Make/Zapier. I integrate at the API level, and I'd rather say that upfront.
 
 ---
 
-![Philip's GitHub stats](https://github-readme-stats.vercel.app/api?username=keemdevy&show_icons=true&theme=default&hide_border=true&count_private=true)
+### Repositories here
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=keemdevy&layout=compact&hide_border=true)
+- **[techlog](https://github.com/keemdevy/techlog)** — résumé & portfolio site.
+  Next.js 14 + NestJS 10 monorepo, deployed on Vercel.
+  Live: [techlog-philip.vercel.app/resume](https://techlog-philip.vercel.app/resume)
 
-![Profile views](https://komarev.com/ghpvc/?username=keemdevy&color=blue&style=flat)
-<!--
-**keemdevy/keemdevy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Most of my delivered work lives in client repositories and can't be published.
+The [Git command & troubleshooting notes](https://github.com/keemdevy/techlog/blob/main/docs/posts/git-essential-commands-and-troubleshooting.md)
+in that repo are the kind of thing I write down as I go.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Working with me
+
+Remote, contract basis. I start by telling you what's wrong before proposing a fix —
+a written diagnosis with priorities, so you can decide how far to go.
+
+- 🌐 [anarchos.kr](https://anarchos.kr)
+- 💼 [LinkedIn](https://www.linkedin.com/in/anarchos-kim/)
+- 📫 keemdevy@gmail.com
+
+---
+
+<sub>백엔드·프론트엔드·인프라를 한 사람이 보는 풀스택 개발자입니다. 원격·비상주 계약으로 일합니다.</sub>

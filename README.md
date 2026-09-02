@@ -1,4 +1,4 @@
-## Sungwoo Kim (김성우) · `anarchos`
+## KIMSUNGWOO (김성우) · `anarchos`
 
 **Full-stack developer — backend, frontend, and infrastructure handled by one person.**
 
@@ -32,9 +32,11 @@ Make/Zapier. I integrate at the API level, and I'd rather say that upfront.
 
 ### Repositories here
 
-- **[techlog](https://github.com/keemdevy/techlog)** — résumé & portfolio site.
-  Next.js 14 + NestJS 10 monorepo, deployed on Vercel.
-  Live: [techlog-philip.vercel.app/resume](https://techlog-philip.vercel.app/resume)
+**Résumé:** [anarchos.kr/resume](https://anarchos.kr/resume) — decision records from
+seven production projects: what I compared, what I rejected, and why.
+
+- **[techlog](https://github.com/keemdevy/techlog)** — writing and site source.
+  Next.js 14 + NestJS 10 monorepo.
 
 Most of my delivered work lives in client repositories and can't be published.
 The [Git command & troubleshooting notes](https://github.com/keemdevy/techlog/blob/main/docs/posts/git-essential-commands-and-troubleshooting.md)
@@ -49,7 +51,7 @@ a written diagnosis with priorities, so you can decide how far to go.
 
 - 🌐 [anarchos.kr](https://anarchos.kr)
 - 💼 [LinkedIn](https://www.linkedin.com/in/anarchos-kim/)
-- 📫 keemdevy@gmail.com
+- 📫 keemdevy@anarchos.kr
 
 ---
 

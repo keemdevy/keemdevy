@@ -30,17 +30,14 @@ Make/Zapier. I integrate at the API level, and I'd rather say that upfront.
 
 ---
 
-### Repositories here
+### Where to look
 
 **Résumé:** [anarchos.kr/resume](https://anarchos.kr/resume) — decision records from
 seven production projects: what I compared, what I rejected, and why.
 
-- **[techlog](https://github.com/keemdevy/techlog)** — writing and site source.
-  Next.js 14 + NestJS 10 monorepo.
-
-Most of my delivered work lives in client repositories and can't be published.
-The [Git command & troubleshooting notes](https://github.com/keemdevy/techlog/blob/main/docs/posts/git-essential-commands-and-troubleshooting.md)
-in that repo are the kind of thing I write down as I go.
+Most of my delivered work lives in client repositories and can't be published, so
+the résumé is where the reasoning lives instead of the code: each case shows the
+options I weighed, the one I turned down, and the number it moved.
 
 ---
 
